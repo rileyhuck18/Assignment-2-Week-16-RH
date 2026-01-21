@@ -591,7 +591,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1308696030}
-  - component: {fileID: 1308696029}
+  - component: {fileID: 1308696031}
   m_Layer: 0
   m_Name: HandManager
   m_TagString: Untagged
@@ -599,18 +599,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1308696029
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1308696028}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0d8bbed36a767401894eedd9e15a6845, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HandManager
 --- !u!4 &1308696030
 Transform:
   m_ObjectHideFlags: 0
@@ -626,6 +614,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1308696031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308696028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d8bbed36a767401894eedd9e15a6845, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HandManager
+  maxHandSize: 10
+  cardPrefab: {fileID: 3504420624485132188}
+  splineContainer: {fileID: 1166534839}
+  spawnPoint: {fileID: 731064431}
+  moveDuration: 0.25
 --- !u!1001 &3504420624485132187
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -687,6 +692,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e26088c22b3344642b6bd08c7e602bf3, type: 3}
+--- !u!1 &3504420624485132188 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3413770321542991163, guid: e26088c22b3344642b6bd08c7e602bf3, type: 3}
+  m_PrefabInstance: {fileID: 3504420624485132187}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
