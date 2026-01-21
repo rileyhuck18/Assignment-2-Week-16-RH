@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Splines;
+using DG.Tweening;
 
 public class HandManager : MonoBehaviour
 {
